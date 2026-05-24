@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+faker
+openpyxl
+requests
+beautifulsoup4
+sqlalchemy
+pymongo
+pymysql
+plotly
+pyarrow
+lxml
